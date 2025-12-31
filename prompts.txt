@@ -1,0 +1,25 @@
+Analyze this job for Adarsh Gella (Tech: Vue.js, React, Node.js, TypeScript, Python).
+
+JD:
+Title: {{ $json.title }}
+Company: {{ $json.organization || $json.companyName }}
+Original_URL: {{ $json.url }}
+
+INSTRUCTIONS:
+1. Determine if Visa is denied (true/false).
+2. Score 0-100 based on tech fit.
+3. Identify 3 company values.
+4. Write a 3-paragraph cover letter.
+5. IMPORTANT: You must include the "job_url" field in the output exactly as provided in the JD section above.
+
+OUTPUT ONLY A FLAT JSON OBJECT. DO NOT NEST PROPERTIES. 
+Example of correct format:
+{
+  "company_name": "Example Corp",
+  "job_title": "Developer",
+  "job_url": "PASTE THE URL HERE",
+  "visa_denied": false,
+  "match_score": 85,
+  "company_values": "Value1, Value2, Value3",
+  "cover_letter": "Dear Hiring Manager..."
+}
